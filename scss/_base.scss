@@ -1,0 +1,91 @@
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: $font-size-base;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: $font-primary;
+    line-height: $line-height-base;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    transition: background-color $transition-normal, color $transition-normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: $font-heading;
+    line-height: $line-height-heading;
+    margin-bottom: $spacing-md;
+    color: var(--color-primary);
+}
+
+h1 {
+    font-size: $font-size-h1;
+    
+    @media (max-width: $breakpoint-tablet) {
+        font-size: 1.75rem;
+    }
+}
+
+h2 {
+    font-size: $font-size-h2;
+    
+    @media (max-width: $breakpoint-tablet) {
+        font-size: 1.5rem;
+    }
+}
+
+h3 {
+    font-size: $font-size-h3;
+}
+
+h4 {
+    font-size: $font-size-h4;
+}
+
+p {
+    margin-bottom: $spacing-md;
+}
+
+a {
+    color: var(--color-secondary);
+    text-decoration: none;
+    transition: color $transition-fast;
+    
+    &:hover {
+        color: var(--color-accent);
+    }
+}
+
+ul, ol {
+    margin-left: $spacing-lg;
+    margin-bottom: $spacing-md;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: 0 $container-padding;
+    
+    @media (max-width: $breakpoint-tablet) {
+        padding: 0 $spacing-md;
+    }
+}
+
+.container-narrow {
+    max-width: $container-narrow-width;
+}

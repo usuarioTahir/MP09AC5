@@ -1,0 +1,23 @@
+{
+  "name": "mp09ac5",
+  "version": "1.0.0",
+  "description": "Blog sobre computación retro - Proyecto AC5 MP09",
+  "main": "index.html",
+  "scripts": {
+    "sass:build": "sass scss/main.scss css/styles.css",
+    "sass:watch": "sass --watch scss/main.scss css/styles.css",
+    "sass:prod": "sass scss/main.scss css/styles.css --style=compressed"
+  },
+  "keywords": [
+    "retro",
+    "computing",
+    "blog",
+    "scss",
+    "responsive"
+  ],
+  "author": "ETP Xavier Students",
+  "license": "MIT",
+  "devDependencies": {
+    "sass": "^1.80.7"
+  }
+}

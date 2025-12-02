@@ -1,0 +1,26 @@
+
+:root,
+body[data-theme="light"] {
+    --color-primary: #{$color-primary-light};
+    --color-secondary: #{$color-secondary-light};
+    --color-accent: #{$color-accent-light};
+    --color-bg: #{$color-bg-light};
+    --color-bg-card: #{$color-bg-card-light};
+    --color-text: #{$color-text-light};
+    --color-text-muted: #{$color-text-muted-light};
+    --color-border: #{$color-border-light};
+    --color-shadow: #{$color-shadow-light};
+}
+
+// Tema oscuro
+body[data-theme="dark"] {
+    --color-primary: #{$color-primary-dark};
+    --color-secondary: #{$color-secondary-dark};
+    --color-accent: #{$color-accent-dark};
+    --color-bg: #{$color-bg-dark};
+    --color-bg-card: #{$color-bg-card-dark};
+    --color-text: #{$color-text-dark};
+    --color-text-muted: #{$color-text-muted-dark};
+    --color-border: #{$color-border-dark};
+    --color-shadow: #{$color-shadow-dark};
+}
